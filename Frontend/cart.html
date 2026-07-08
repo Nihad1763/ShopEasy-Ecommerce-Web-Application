@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | ShopEasy</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span>ShopEasy</span>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="products.html">Products</a></li>
+
+            <li><a class="active"
+                   href="cart.html">Cart</a></li>
+
+            <li><a href="orders.html">Orders</a></li>
+
+            <li><a href="payment.html">Payment</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li><a href="register.html">Register</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= TITLE ================= -->
+
+<section class="page-title">
+
+    <h1>
+
+        Shopping Cart
+
+    </h1>
+
+    <p>
+
+        Review your selected products.
+
+    </p>
+
+</section>
+
+<!-- ================= CART ITEMS ================= -->
+
+<section class="cart-section">
+
+    <div id="cartContainer">
+
+        <!-- Loaded from cart.js -->
+
+    </div>
+
+</section>
+
+<!-- ================= TOTAL ================= -->
+
+<section class="cart-total">
+
+    <h2>
+
+        Grand Total :
+
+        ₹ <span id="grandTotal">0</span>
+
+    </h2>
+
+</section>
+
+<!-- ================= PLACE ORDER ================= -->
+
+<section class="place-order">
+
+    <button onclick="goToOrder()">
+
+        Place Order
+
+    </button>
+
+</section>
+
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>

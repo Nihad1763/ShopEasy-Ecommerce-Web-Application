@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login | ShopEasy</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span>ShopEasy</span>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="products.html">Products</a></li>
+
+            <li><a href="cart.html">Cart</a></li>
+
+            <li><a href="orders.html">Orders</a></li>
+
+            <li><a href="payment.html">Payment</a></li>
+
+            <li><a class="active"
+                   href="login.html">
+
+                Login
+
+            </a></li>
+
+            <li><a href="register.html">Register</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="page-title">
+
+    <h1>
+
+        Login
+
+    </h1>
+
+    <p>
+
+        Welcome Back to ShopEasy
+
+    </p>
+
+</section>
+
+<section class="login-section">
+
+    <div class="login-form">
+
+        <h2>
+
+            User Login
+
+        </h2>
+
+        <input
+        type="email"
+        id="email"
+        placeholder="Enter Email">
+
+        <input
+        type="password"
+        id="password"
+        placeholder="Enter Password">
+
+        <button
+        onclick="loginUser()">
+
+            Login
+
+        </button>
+
+        <p class="login-link">
+
+            Don't have an account?
+
+            <a href="register.html">
+
+                Register
+
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+<script src="js/login.js"></script>
+
+</body>
+
+</html>

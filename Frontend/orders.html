@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Place Order | ShopEasy</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span>ShopEasy</span>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="products.html">Products</a></li>
+
+            <li><a href="cart.html">Cart</a></li>
+
+            <li><a class="active"
+                   href="orders.html">
+
+                Orders
+
+            </a></li>
+
+            <li><a href="payment.html">Payment</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li><a href="register.html">Register</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= PAGE TITLE ================= -->
+
+<section class="page-title">
+
+    <h1>
+
+        Place Your Order
+
+    </h1>
+
+    <p>
+
+        Fill your delivery details.
+
+    </p>
+
+</section>
+
+<!-- ================= ORDER FORM ================= -->
+
+<section class="order-section">
+
+    <div class="order-form">
+
+        <h2>
+
+            Delivery Details
+
+        </h2>
+
+        <input
+
+        type="text"
+
+        id="customerName"
+
+        placeholder="Customer Name">
+
+        <textarea
+
+        id="address"
+
+        rows="4"
+
+        placeholder="Delivery Address">
+
+        </textarea>
+
+        <input
+
+        type="text"
+
+        id="mobile"
+
+        placeholder="Mobile Number">
+
+        <input
+
+        type="number"
+
+        id="totalAmount"
+
+        readonly>
+
+        <input
+
+        type="text"
+
+        id="status"
+
+        value="Placed"
+
+        readonly>
+
+        <button
+
+        onclick="placeOrder()">
+
+            Place Order
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= ORDER LIST ================= -->
+
+<section class="order-list-section">
+
+    <h2>
+
+        Order History
+
+    </h2>
+
+    <div id="orderContainer">
+
+    </div>
+
+</section>
+
+<script src="js/order.js"></script>
+
+</body>
+
+</html>
